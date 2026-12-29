@@ -16,6 +16,7 @@
     "images:responsive:markup": "node scripts/check-responsive-markup.mjs"
   },
   "dependencies": {
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.3",
     "astro": "^7.2.9",
     "cheerio": "^1.2.0",

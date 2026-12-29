@@ -49,6 +49,7 @@ const collectionPageJsonLd = isCollectionPage
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex, follow" />}
+    <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href={`${SITE_URL}/rss.xml`} />
 
     <!-- Fonts (non-render-blocking; replaces the old CSS @import) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
