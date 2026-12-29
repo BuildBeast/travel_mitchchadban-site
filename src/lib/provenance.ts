@@ -64,10 +64,26 @@ export interface Provenance {
   photography?: boolean;
   /**
    * ISO date (YYYY-MM-DD). Set ONLY where a trustworthy publication date
-   * exists. None of the 26 migrated chronicles has one: the inert Cargo-era
-   * JSON-LD drafts embedded in some of their bodies cite thereandbackagain.blog
-   * URLs that were never live, and the visible "Travel Chronicle · <month>"
-   * kickers denote the trip period, not publication. Omitted, never guessed.
+   * exists. None of the 26 original migrated chronicles has one: the inert
+   * Cargo-era JSON-LD drafts embedded in some of their bodies cite
+   * thereandbackagain.blog URLs that were never live, and the visible
+   * "Travel Chronicle · <month>" kickers denote the trip period, not
+   * publication. Omitted, never guessed.
+   *
+   * 29 articles (28 South America–region pages plus the Granada day-trip
+   * article, all added to the repo in one commit) carry `2026-11-20` on
+   * different evidence: not editorial record, but the date that commit's
+   * code first went live. Evidence: commit `cae5a436` ("SEO content
+   * strengthening wave 1 (#3)") was deployed to production as Vercel
+   * deployment `dpl_Hs8LmVM9XdVcHzfZDYTvrFz7AkyL` (state READY), created
+   * 2026-11-19T20:28:52Z — 2026-11-20 in the repo's own Sydney/AEDT time,
+   * which is the date recorded here. git shows all 29 pages were added in
+   * that single squashed commit, so no finer-grained date is available;
+   * ordering within the commit's bullet-point message is not evidence and
+   * was not used. Two of the 29 — `buenos-aires-neighbourhoods` and
+   * `plaza-de-mayo-buenos-aires` — carry no JSON-LD at all and were left
+   * unchanged; their `2026-11-20` date lives only in the RSS feed
+   * (`src/pages/rss.xml.js`), not here.
    */
   published?: string;
   /**

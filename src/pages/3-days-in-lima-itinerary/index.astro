@@ -13,7 +13,9 @@ const title = "3 Days in Lima: Complete Itinerary — There & Back Again";
 const description = "A three-day Lima itinerary through the historic centre, Barranco, Miraflores, archaeological sites and museums, based on a first-hand September 2026 visit.";
 const canonical = "https://there-and-back.mitchchadban.com/3-days-in-lima-itinerary/";
 const image = "/images/3-days-in-lima-itinerary/lima-miraflores-pacific-coast-1200w.jpg";
-const PROVENANCE = { photography: true };
+// Publish date is a production-deployment date, not a trip date — see
+// src/lib/provenance.ts for the commit and deployment evidence.
+const PROVENANCE = { photography: true, published: '2026-11-20' };
 
 const faqItems = [
   { question: "Is three days enough for Lima?", answer: "Yes, three days can cover the historic centre, Barranco, Miraflores, the Pacific coast, archaeological sites and museums. The route is fast, especially on Day 2, and four days would make it more comfortable." },

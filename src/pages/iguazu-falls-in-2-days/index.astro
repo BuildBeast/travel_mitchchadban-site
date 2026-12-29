@@ -13,7 +13,9 @@ const title = "Iguazú Falls in 2 Days: Argentina and Brazil — There & Back Ag
 const description = "A first-hand two-day Iguazú Falls itinerary across Argentina and Brazil, covering the circuits, Brazilian panorama, Macuco Safari and Parque das Aves.";
 const canonical = "https://there-and-back.mitchchadban.com/iguazu-falls-in-2-days/";
 const image = "/images/iguazu-falls-in-2-days/iguazu-falls-panorama-1200w.jpg";
-const PROVENANCE = { photography: true };
+// Publish date is a production-deployment date, not a trip date — see
+// src/lib/provenance.ts for the commit and deployment evidence.
+const PROVENANCE = { photography: true, published: '2026-11-20' };
 
 const faqItems = [
   { question: "Is two days enough for Iguazú Falls?", answer: "Yes. Two full days are the right minimum for a first visit that wants both countries without compressing them into one cross-border day. Keep the arrival evening separate, give Argentina its own day, give Brazil its own day and leave the following day for departure if possible." },

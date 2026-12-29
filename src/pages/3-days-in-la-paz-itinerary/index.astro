@@ -13,7 +13,9 @@ const title = "3 Days in La Paz: Complete Itinerary — There & Back Again";
 const description = "A first-hand three-day La Paz itinerary through Plaza Murillo, markets, museums, Mi Teleférico, Hernando Siles Stadium and Valle de la Luna.";
 const canonical = "https://there-and-back.mitchchadban.com/3-days-in-la-paz-itinerary/";
 const image = "/images/3-days-in-la-paz-itinerary/la-paz-teleferico-over-city-1200w.jpg";
-const PROVENANCE = { photography: true };
+// Publish date is a production-deployment date, not a trip date — see
+// src/lib/provenance.ts for the commit and deployment evidence.
+const PROVENANCE = { photography: true, published: '2026-11-20' };
 
 const faqItems = [
   { question: "Is three days enough for La Paz?", answer: "Yes. Three days give the city a clear sequence: the civic centre and markets first, museums and cable-car movement second, then Valle de la Luna beyond the dense urban bowl. A longer stay would allow more neighbourhoods and highland excursions, but three days are enough for a strong first reading." },

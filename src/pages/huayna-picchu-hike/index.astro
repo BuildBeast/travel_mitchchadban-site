@@ -15,7 +15,7 @@ const image = "/images/huayna-picchu-hike/huayna-picchu-view-over-valley-1200w.j
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Article", headline: "Huayna Picchu Hike: What the Climb Is Really Like", description, author: { "@type": "Person", name: "Mitch Chadban" }, publisher: { "@type": "Organization", name: "There & Back Again", url: "https://there-and-back.mitchchadban.com/" }, mainEntityOfPage: { "@type": "WebPage", "@id": canonical }, url: canonical, inLanguage: "en-AU", image: `https://there-and-back.mitchchadban.com${image}` },
+    { "@type": "Article", headline: "Huayna Picchu Hike: What the Climb Is Really Like", description, author: { "@type": "Person", name: "Mitch Chadban" }, publisher: { "@type": "Organization", name: "There & Back Again", url: "https://there-and-back.mitchchadban.com/" }, mainEntityOfPage: { "@type": "WebPage", "@id": canonical }, url: canonical, inLanguage: "en-AU", datePublished: "2026-11-20" /* deployment date, not a trip date -- see src/lib/provenance.ts */, image: `https://there-and-back.mitchchadban.com${image}` },
     { "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://there-and-back.mitchchadban.com/" }, { "@type": "ListItem", position: 2, name: "Chronicles", item: "https://there-and-back.mitchchadban.com/chronicles/" }, { "@type": "ListItem", position: 3, name: "Huayna Picchu Hike: What the Climb Is Really Like", item: canonical } ] },
   ],
 };

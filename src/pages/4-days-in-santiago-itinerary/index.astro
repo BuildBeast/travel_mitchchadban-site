@@ -13,7 +13,9 @@ const title = "4 Days in Santiago: Complete Itinerary — There & Back Again";
 const description = "A first-hand four-day Santiago itinerary through the civic centre, museums, markets, parks, viewpoints and neighbourhoods of Chile’s capital.";
 const canonical = "https://there-and-back.mitchchadban.com/4-days-in-santiago-itinerary/";
 const image = "/images/4-days-in-santiago-itinerary/santiago-skyline-mountain-backdrop-1200w.jpg";
-const PROVENANCE = { photography: true };
+// Publish date is a production-deployment date, not a trip date — see
+// src/lib/provenance.ts for the commit and deployment evidence.
+const PROVENANCE = { photography: true, published: '2026-11-20' };
 const faqItems = [
   {
     question: "Is four days enough for Santiago?",

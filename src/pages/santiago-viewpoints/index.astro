@@ -13,7 +13,9 @@ const title = "Santiago Viewpoints: Which View to Choose — There & Back Again"
 const description = "A first-hand comparison of Santiago viewpoints: San Cristóbal, Santa Lucía and Sky Costanera, and what each reveals about the city.";
 const canonical = "https://there-and-back.mitchchadban.com/santiago-viewpoints/";
 const image = "/images/4-days-in-santiago-itinerary/santiago-skyline-mountain-backdrop-1200w.jpg";
-const PROVENANCE = { photography: true };
+// Publish date is a production-deployment date, not a trip date — see
+// src/lib/provenance.ts for the commit and deployment evidence.
+const PROVENANCE = { photography: true, published: '2026-11-20' };
 
 const schema = withProvenance({
   "@context": "https://schema.org",

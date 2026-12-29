@@ -1,8 +1,13 @@
 import rss from '@astrojs/rss';
 
 /**
- * Articles with a documented, trustworthy publication date (the
- * ChronicleMeta-built chronicles that record one).
+ * Articles with a documented, trustworthy publication date.
+ *
+ * 11 are the original ChronicleMeta-built chronicles that record one.
+ * 29 more (28 South America–region pages plus the Granada day-trip
+ * article) carry `2026-11-20` on different evidence: not editorial
+ * record, but the date they first went live in production. See
+ * src/lib/provenance.ts for the commit and Vercel deployment evidence.
  */
 const DATED_ARTICLES = [
   {
@@ -71,6 +76,182 @@ const DATED_ARTICLES = [
     pubDate: '2026-07-30',
     description: 'How eating in Seville works: the tapas system, meal times, markets and what one documented stay actually ate.',
   },
+  {
+    title: '2 Days in Machu Picchu & Aguas Calientes',
+    link: '/2-days-in-machu-picchu-itinerary/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand two-night Machu Picchu and Aguas Calientes itinerary covering the archaeological park, town, Butterfly Zoo and rail journey.',
+  },
+  {
+    title: '24 Days in South America: Complete Itinerary',
+    link: '/24-days-in-south-america-itinerary/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand 24-day South America itinerary through Peru, Bolivia, Chile, Argentina, Brazil and Uruguay, including Machu Picchu, Iguazú Falls and Buenos Aires.',
+  },
+  {
+    title: '3 Days in Granada: Complete Itinerary',
+    link: '/3-days-in-granada-itinerary/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand Granada itinerary centred on the Alhambra, Generalife, Albaicín, historic streets and the city’s layered architecture.',
+  },
+  {
+    title: '3 Days in La Paz: Complete Itinerary',
+    link: '/3-days-in-la-paz-itinerary/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand three-day La Paz itinerary through Plaza Murillo, markets, museums, Mi Teleférico, Hernando Siles Stadium and Valle de la Luna.',
+  },
+  {
+    title: '3 Days in Lima: Complete Itinerary',
+    link: '/3-days-in-lima-itinerary/',
+    pubDate: '2026-11-20',
+    description: 'A three-day Lima itinerary through the historic centre, Barranco, Miraflores, archaeological sites and museums, based on a first-hand September 2026 visit.',
+  },
+  {
+    title: '3 Days in Mendoza: Complete Itinerary',
+    link: '/3-days-in-mendoza-itinerary/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand three-day Mendoza itinerary covering the city, Parque General San Martín, the foothill edge and a separate day in wine country.',
+  },
+  {
+    title: '4 Days in Santiago: Complete Itinerary',
+    link: '/4-days-in-santiago-itinerary/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand four-day Santiago itinerary through the civic centre, museums, markets, parks, viewpoints and neighbourhoods of Chile’s capital.',
+  },
+  {
+    title: '5 Days in Buenos Aires: Complete Itinerary',
+    link: '/5-days-in-buenos-aires-itinerary/',
+    pubDate: '2026-11-20',
+    description: 'A five-night Buenos Aires itinerary through the historic centre, Recoleta, Palermo, San Telmo, Puerto Madero, La Boca and an optional Colonia day trip.',
+  },
+  {
+    title: 'Aguas Calientes: Beyond Machu Picchu',
+    link: '/aguas-calientes-beyond-machu-picchu/',
+    pubDate: '2026-11-20',
+    description: 'A practical account of Aguas Calientes beyond Machu Picchu, covering the railway town, market, Butterfly Zoo, hot springs and why two nights can work.',
+  },
+  {
+    title: 'Barranco to Miraflores: Lima Coastal Route',
+    link: '/barranco-to-miraflores-lima/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand mixed route through Barranco and Miraflores in Lima, from street art and architecture to the cliffs and Pacific coast.',
+  },
+  {
+    title: 'Best Things to Do in Buenos Aires',
+    link: '/best-things-to-do-in-buenos-aires/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to the best things to do in Buenos Aires, from Plaza de Mayo and Teatro Colón to Recoleta, San Telmo, La Boca, Puerto Madero and Palermo.',
+  },
+  {
+    title: 'Best Things to Do in La Paz',
+    link: '/best-things-to-do-in-la-paz/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to the best things to do in La Paz, from Mi Teleférico and the city markets to Plaza Murillo, museums, viewpoints and Valle de la Luna.',
+  },
+  {
+    title: 'Best Things to Do in Lima: A First-Hand Guide',
+    link: '/best-things-to-do-in-lima/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to Lima’s Historic Centre, Barranco, the Pacific coast, huacas, Museo Larco and the museums that explain the city’s many layers.',
+  },
+  {
+    title: 'Best Things to Do in Mendoza: A First-Hand Guide',
+    link: '/best-things-to-do-in-mendoza/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to the best things to do in Mendoza, from its formal streets and parks to Cerro de la Gloria and a separate day in wine country.',
+  },
+  {
+    title: 'Best Things to Do in Santiago',
+    link: '/best-things-to-do-in-santiago/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to the best things to do in Santiago, Chile, from the historic centre and Vega Central to museums, parks and the city’s viewpoints.',
+  },
+  {
+    title: 'Buenos Aires Neighbourhoods: A Barrio Guide',
+    link: '/buenos-aires-neighbourhoods/',
+    // This page carries no JSON-LD (see src/lib/provenance.ts); the date below exists only in this feed.
+    pubDate: '2026-11-20',
+    description: 'A barrio-by-barrio guide to Buenos Aires, from the civic centre and Recoleta to San Telmo, Puerto Madero, La Boca and Palermo.',
+  },
+  {
+    title: 'Cusco to La Paz by Overnight Bus: What to Expect',
+    link: '/cusco-to-la-paz-overnight-bus/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand account of the comfortable Transzela overnight bus from Cusco to La Paz, including the 15-hour crossing, border process and arrival in Bolivia.',
+  },
+  {
+    title: 'Huaca Pucllana, Lima: Is It Worth Visiting? | There & Back Again',
+    link: '/huaca-pucllana-lima/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand visit to Huaca Pucllana in Miraflores, where Lima’s pre-Hispanic adobe architecture remains inside the modern city.',
+  },
+  {
+    title: 'Huayna Picchu Hike: What to Expect',
+    link: '/huayna-picchu-hike/',
+    pubDate: '2026-11-20',
+    description: 'A practical account of the Huayna Picchu climb, covering the steep stone trail, mountain views, access planning and Machu Picchu below.',
+  },
+  {
+    title: 'Iguazú Falls: Argentina or Brazil?',
+    link: '/iguazu-falls-argentina-vs-brazil/',
+    pubDate: '2026-11-20',
+    description: 'A clear comparison of the Argentina and Brazil sides of Iguazú Falls: circuits and immersion in Argentina, panorama and wildlife additions in Brazil.',
+  },
+  {
+    title: 'Iguazú Falls in 2 Days: Argentina and Brazil',
+    link: '/iguazu-falls-in-2-days/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand two-day Iguazú Falls itinerary across Argentina and Brazil, covering the circuits, Brazilian panorama, Macuco Safari and Parque das Aves.',
+  },
+  {
+    title: 'La Paz Markets: Witches’ Market',
+    link: '/la-paz-markets/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to La Paz’s Witches’ Market and Mercado Rodríguez, explaining how their ritual and everyday commerce reveal different sides of the city.',
+  },
+  {
+    title: 'Lima Historic Centre & San Francisco Catacombs | There & Back Again',
+    link: '/lima-historic-centre-san-francisco-catacombs/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to Lima’s Historic Centre, from San Francisco and its catacombs to Plaza Mayor, the Cathedral, Santo Domingo and Las Nazarenas.',
+  },
+  {
+    title: 'Mendoza Beyond Wine: Parks and the City',
+    link: '/mendoza-beyond-wine/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand look at Mendoza beyond its wineries, from Parque General San Martín and Cerro de la Gloria to the parks, monuments and streets of the city.',
+  },
+  {
+    title: 'Mi Teleférico in La Paz',
+    link: '/mi-teleferico-la-paz/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to riding Mi Teleférico in La Paz as public transport, viewpoint and the clearest way to understand the city’s vertical geography.',
+  },
+  {
+    title: 'Parque das Aves, Foz do Iguaçu',
+    link: '/parque-das-aves-foz-do-iguacu/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand visit to Parque das Aves in Foz do Iguaçu, a conservation-focused Atlantic Forest bird park beside the Brazilian side of Iguazú Falls.',
+  },
+  {
+    title: 'Plaza de Mayo, Buenos Aires: A First Visit',
+    link: '/plaza-de-mayo-buenos-aires/',
+    // This page carries no JSON-LD (see src/lib/provenance.ts); the date below exists only in this feed.
+    pubDate: '2026-11-20',
+    description: 'Why Plaza de Mayo matters, what to see around Buenos Aires’s civic heart, and how to combine the square with the Cathedral, Cabildo and Congress.',
+  },
+  {
+    title: 'Santiago Viewpoints: Which View to Choose',
+    link: '/santiago-viewpoints/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand comparison of Santiago viewpoints: San Cristóbal, Santa Lucía and Sky Costanera, and what each reveals about the city.',
+  },
+  {
+    title: 'Valle de la Luna, La Paz: Is It Worth Visiting? | There & Back Again',
+    link: '/valle-de-la-luna-la-paz/',
+    pubDate: '2026-11-20',
+    description: 'A first-hand guide to Valle de la Luna near La Paz: the eroded formations, walking experience, practical timing and whether the excursion is worth visiting.',
+  },
 ];
 
 /**
@@ -137,39 +318,9 @@ const UNDATED_ARTICLES = [
     description: 'A two-day Fez itinerary through Fez el-Bali, the tanneries and madrasas, with where to stay, food, guide advice and practical medina planning.',
   },
   {
-    title: '2 Days in Machu Picchu & Aguas Calientes',
-    link: '/2-days-in-machu-picchu-itinerary/',
-    description: 'A first-hand two-night Machu Picchu and Aguas Calientes itinerary covering the archaeological park, town, Butterfly Zoo and rail journey.',
-  },
-  {
-    title: '24 Days in South America: Complete Itinerary',
-    link: '/24-days-in-south-america-itinerary/',
-    description: 'A first-hand 24-day South America itinerary through Peru, Bolivia, Chile, Argentina, Brazil and Uruguay, including Machu Picchu, Iguazú Falls and Buenos Aires.',
-  },
-  {
-    title: '3 Days in Granada: Complete Itinerary',
-    link: '/3-days-in-granada-itinerary/',
-    description: 'A first-hand Granada itinerary centred on the Alhambra, Generalife, Albaicín, historic streets and the city’s layered architecture.',
-  },
-  {
-    title: '3 Days in La Paz: Complete Itinerary',
-    link: '/3-days-in-la-paz-itinerary/',
-    description: 'A first-hand three-day La Paz itinerary through Plaza Murillo, markets, museums, Mi Teleférico, Hernando Siles Stadium and Valle de la Luna.',
-  },
-  {
-    title: '3 Days in Lima: Complete Itinerary',
-    link: '/3-days-in-lima-itinerary/',
-    description: 'A three-day Lima itinerary through the historic centre, Barranco, Miraflores, archaeological sites and museums, based on a first-hand September 2026 visit.',
-  },
-  {
     title: '3 Days in Madrid: Complete Itinerary',
     link: '/3-days-in-madrid-the-capital-at-full-volume/',
     description: 'A three-day Madrid itinerary covering the historic centre, museums, markets and food, with day-by-day routes, transport advice and practical costs.',
-  },
-  {
-    title: '3 Days in Mendoza: Complete Itinerary',
-    link: '/3-days-in-mendoza-itinerary/',
-    description: 'A first-hand three-day Mendoza itinerary covering the city, Parque General San Martín, the foothill edge and a separate day in wine country.',
   },
   {
     title: '3 Days in Tangier: Itinerary and Practical Guide',
@@ -192,11 +343,6 @@ const UNDATED_ARTICLES = [
     description: 'A four-day Mondim de Basto itinerary with mountain scenery, village life, transport advice and the case for stepping off Portugal’s main circuit.',
   },
   {
-    title: '4 Days in Santiago: Complete Itinerary',
-    link: '/4-days-in-santiago-itinerary/',
-    description: 'A first-hand four-day Santiago itinerary through the civic centre, museums, markets, parks, viewpoints and neighbourhoods of Chile’s capital.',
-  },
-  {
     title: '4 Days in Valencia: Complete Itinerary',
     link: '/4-days-in-valencia-itinerary/',
     description: 'A four-day Valencia itinerary covering the old city, Turia Gardens, City of Arts and Sciences, Albufera and paella, with practical route planning.',
@@ -205,11 +351,6 @@ const UNDATED_ARTICLES = [
     title: '4 Weeks Portugal to Spain by Rail & Road',
     link: '/4-weeks-portugal-to-spain-by-rail-road/',
     description: 'A four-week Portugal-to-Spain itinerary, Porto to Barcelona almost entirely overland — port lodges, fado, Algarve cliffs and Gaudí\'s basilica.',
-  },
-  {
-    title: '5 Days in Buenos Aires: Complete Itinerary',
-    link: '/5-days-in-buenos-aires-itinerary/',
-    description: 'A five-night Buenos Aires itinerary through the historic centre, Recoleta, Palermo, San Telmo, Puerto Madero, La Boca and an optional Colonia day trip.',
   },
   {
     title: '5 Days in Lisbon: Complete Itinerary',
@@ -227,74 +368,9 @@ const UNDATED_ARTICLES = [
     description: 'A seven-day Barcelona itinerary covering Gaudí, the Gothic Quarter, Montjuïc, food and day trips, with a practical week-long route and first-hand planning.',
   },
   {
-    title: 'Aguas Calientes: Beyond Machu Picchu',
-    link: '/aguas-calientes-beyond-machu-picchu/',
-    description: 'A practical account of Aguas Calientes beyond Machu Picchu, covering the railway town, market, Butterfly Zoo, hot springs and why two nights can work.',
-  },
-  {
-    title: 'Barranco to Miraflores: Lima Coastal Route',
-    link: '/barranco-to-miraflores-lima/',
-    description: 'A first-hand mixed route through Barranco and Miraflores in Lima, from street art and architecture to the cliffs and Pacific coast.',
-  },
-  {
-    title: 'Best Things to Do in Buenos Aires',
-    link: '/best-things-to-do-in-buenos-aires/',
-    description: 'A first-hand guide to the best things to do in Buenos Aires, from Plaza de Mayo and Teatro Colón to Recoleta, San Telmo, La Boca, Puerto Madero and Palermo.',
-  },
-  {
-    title: 'Best Things to Do in La Paz',
-    link: '/best-things-to-do-in-la-paz/',
-    description: 'A first-hand guide to the best things to do in La Paz, from Mi Teleférico and the city markets to Plaza Murillo, museums, viewpoints and Valle de la Luna.',
-  },
-  {
-    title: 'Best Things to Do in Lima: A First-Hand Guide',
-    link: '/best-things-to-do-in-lima/',
-    description: 'A first-hand guide to Lima’s Historic Centre, Barranco, the Pacific coast, huacas, Museo Larco and the museums that explain the city’s many layers.',
-  },
-  {
-    title: 'Best Things to Do in Mendoza: A First-Hand Guide',
-    link: '/best-things-to-do-in-mendoza/',
-    description: 'A first-hand guide to the best things to do in Mendoza, from its formal streets and parks to Cerro de la Gloria and a separate day in wine country.',
-  },
-  {
-    title: 'Best Things to Do in Santiago',
-    link: '/best-things-to-do-in-santiago/',
-    description: 'A first-hand guide to the best things to do in Santiago, Chile, from the historic centre and Vega Central to museums, parks and the city’s viewpoints.',
-  },
-  {
-    title: 'Buenos Aires Neighbourhoods: A Barrio Guide',
-    link: '/buenos-aires-neighbourhoods/',
-    description: 'A barrio-by-barrio guide to Buenos Aires, from the civic centre and Recoleta to San Telmo, Puerto Madero, La Boca and Palermo.',
-  },
-  {
-    title: 'Cusco to La Paz by Overnight Bus: What to Expect',
-    link: '/cusco-to-la-paz-overnight-bus/',
-    description: 'A first-hand account of the comfortable Transzela overnight bus from Cusco to La Paz, including the 15-hour crossing, border process and arrival in Bolivia.',
-  },
-  {
     title: 'Douro Valley Day Trip from Porto: One-Day Guide',
     link: '/douro-valley-day-trip/',
     description: 'A Douro Valley day trip from Porto with terraced vineyards, wine-country scenery and practical transport choices, plus realistic timing for a one-day visit.',
-  },
-  {
-    title: 'Huaca Pucllana, Lima: Is It Worth Visiting? | There & Back Again',
-    link: '/huaca-pucllana-lima/',
-    description: 'A first-hand visit to Huaca Pucllana in Miraflores, where Lima’s pre-Hispanic adobe architecture remains inside the modern city.',
-  },
-  {
-    title: 'Huayna Picchu Hike: What to Expect',
-    link: '/huayna-picchu-hike/',
-    description: 'A practical account of the Huayna Picchu climb, covering the steep stone trail, mountain views, access planning and Machu Picchu below.',
-  },
-  {
-    title: 'Iguazú Falls: Argentina or Brazil?',
-    link: '/iguazu-falls-argentina-vs-brazil/',
-    description: 'A clear comparison of the Argentina and Brazil sides of Iguazú Falls: circuits and immersion in Argentina, panorama and wildlife additions in Brazil.',
-  },
-  {
-    title: 'Iguazú Falls in 2 Days: Argentina and Brazil',
-    link: '/iguazu-falls-in-2-days/',
-    description: 'A first-hand two-day Iguazú Falls itinerary across Argentina and Brazil, covering the circuits, Brazilian panorama, Macuco Safari and Parque das Aves.',
   },
   {
     title: 'Italy, Morocco and Seville: 4-Week Itinerary',
@@ -302,44 +378,9 @@ const UNDATED_ARTICLES = [
     description: 'A four-week itinerary through Italy, Morocco and Seville, linking Rome, Bologna, Marrakech, Tangier and Andalucía with practical route planning.',
   },
   {
-    title: 'La Paz Markets: Witches’ Market',
-    link: '/la-paz-markets/',
-    description: 'A first-hand guide to La Paz’s Witches’ Market and Mercado Rodríguez, explaining how their ritual and everyday commerce reveal different sides of the city.',
-  },
-  {
-    title: 'Lima Historic Centre & San Francisco Catacombs | There & Back Again',
-    link: '/lima-historic-centre-san-francisco-catacombs/',
-    description: 'A first-hand guide to Lima’s Historic Centre, from San Francisco and its catacombs to Plaza Mayor, the Cathedral, Santo Domingo and Las Nazarenas.',
-  },
-  {
-    title: 'Mendoza Beyond Wine: Parks and the City',
-    link: '/mendoza-beyond-wine/',
-    description: 'A first-hand look at Mendoza beyond its wineries, from Parque General San Martín and Cerro de la Gloria to the parks, monuments and streets of the city.',
-  },
-  {
-    title: 'Mi Teleférico in La Paz',
-    link: '/mi-teleferico-la-paz/',
-    description: 'A first-hand guide to riding Mi Teleférico in La Paz as public transport, viewpoint and the clearest way to understand the city’s vertical geography.',
-  },
-  {
-    title: 'Parque das Aves, Foz do Iguaçu',
-    link: '/parque-das-aves-foz-do-iguacu/',
-    description: 'A first-hand visit to Parque das Aves in Foz do Iguaçu, a conservation-focused Atlantic Forest bird park beside the Brazilian side of Iguazú Falls.',
-  },
-  {
-    title: 'Plaza de Mayo, Buenos Aires: A First Visit',
-    link: '/plaza-de-mayo-buenos-aires/',
-    description: 'Why Plaza de Mayo matters, what to see around Buenos Aires’s civic heart, and how to combine the square with the Cathedral, Cabildo and Congress.',
-  },
-  {
     title: 'San Marino Day Trip from Bologna: Complete Guide',
     link: '/san-marino-day-trip-guide/',
     description: 'A San Marino day trip from Bologna via Rimini, with transport, timing and a walking route through the old republic\'s towers, lanes and mountain viewpoints.',
-  },
-  {
-    title: 'Santiago Viewpoints: Which View to Choose',
-    link: '/santiago-viewpoints/',
-    description: 'A first-hand comparison of Santiago viewpoints: San Cristóbal, Santa Lucía and Sky Costanera, and what each reveals about the city.',
   },
   {
     title: '6 Days in Rome: Complete Itinerary and Food Guide',
@@ -350,11 +391,6 @@ const UNDATED_ARTICLES = [
     title: 'Morocco in 14 Days: Marrakech to Tangier',
     link: '/the-imperial-circuit-morocco-in-14-days/',
     description: 'A 14-day Morocco itinerary through Marrakech, Rabat, Fes and Tangier, with route order, transport, costs and first-hand advice.',
-  },
-  {
-    title: 'Valle de la Luna, La Paz: Is It Worth Visiting? | There & Back Again',
-    link: '/valle-de-la-luna-la-paz/',
-    description: 'A first-hand guide to Valle de la Luna near La Paz: the eroded formations, walking experience, practical timing and whether the excursion is worth visiting.',
   },
 ];
 

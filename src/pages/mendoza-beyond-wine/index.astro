@@ -13,7 +13,9 @@ const title = "Mendoza Beyond Wine: Parks and the City — There & Back Again";
 const description = "A first-hand look at Mendoza beyond its wineries, from Parque General San Martín and Cerro de la Gloria to the parks, monuments and streets of the city.";
 const canonical = "https://there-and-back.mitchchadban.com/mendoza-beyond-wine/";
 const image = "/images/3-days-in-mendoza-itinerary/mendoza-tiled-park-1200w.jpg";
-const PROVENANCE = { photography: true };
+// Publish date is a production-deployment date, not a trip date — see
+// src/lib/provenance.ts for the commit and deployment evidence.
+const PROVENANCE = { photography: true, published: '2026-11-20' };
 
 const schema = withProvenance({
   "@context": "https://schema.org",

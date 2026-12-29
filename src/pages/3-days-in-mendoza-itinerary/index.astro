@@ -13,7 +13,9 @@ const title = '3 Days in Mendoza: Complete Itinerary — There & Back Again';
 const description = 'A first-hand three-day Mendoza itinerary covering the city, Parque General San Martín, the foothill edge and a separate day in wine country.';
 const canonical = 'https://there-and-back.mitchchadban.com/3-days-in-mendoza-itinerary/';
 const image = '/images/3-days-in-mendoza-itinerary/mendoza-tiled-park-1200w.jpg';
-const PROVENANCE = { photography: true };
+// Publish date is a production-deployment date, not a trip date — see
+// src/lib/provenance.ts for the commit and deployment evidence.
+const PROVENANCE = { photography: true, published: '2026-11-20' };
 const faqItems = [
   {
     question: 'Is three days enough for Mendoza?',
